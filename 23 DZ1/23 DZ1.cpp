@@ -161,4 +161,6 @@ int main()
     Show_file(Shop, size);
 
     delete[]Shop;
+
+
 }
