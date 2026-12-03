@@ -31,9 +31,11 @@
   <Project Path="17 Struct/17 Struct.vcxproj" Id="6a1fe9c3-54c1-4c5f-b0de-00bfa255f27c" />
   <Project Path="20 DZ1/20 DZ1.vcxproj" Id="b43fd20a-bd22-431e-a633-06e524cf3ece" />
   <Project Path="20 DZ2/20 DZ2.vcxproj" Id="ee400edc-da78-466f-b970-90eb0c5b83b9" />
+  <Project Path="20 Struct save to file/20 Struct save to file.vcxproj" Id="d3906ae0-67cc-4eeb-b3d8-94030a6cd183" />
   <Project Path="21 DZ/21 DZ.vcxproj" Id="e3d32cea-0fb1-419d-aeb6-84a10d2858e8" />
   <Project Path="21 DZ1/21 DZ1.vcxproj" Id="63f17904-039f-4258-8f28-233aa8a835ef" />
   <Project Path="21 DZ2/21 DZ2.vcxproj" Id="6777ecbb-a102-4410-8f10-6c5d0ae1bf09" />
   <Project Path="22 DZ1/22 DZ1.vcxproj" Id="95f11c23-a510-46a5-8716-67f5d7c1db2e" />
   <Project Path="22 DZ2/22 DZ2.vcxproj" Id="56bb14da-7950-4e69-9704-ee6d83cf91f3" />
+  <Project Path="23 DZ1/23 DZ1.vcxproj" Id="b355514d-08d8-4a19-b8dd-286e6dc0dabb" />
 </Solution>
