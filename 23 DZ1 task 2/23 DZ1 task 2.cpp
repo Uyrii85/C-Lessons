@@ -55,6 +55,8 @@ void read2(Numbers*& numbers, int& size2)
         read2.convert2(number3);
 
         Numbers* temp2 = new Numbers[size2 + 1];
+        
+        
         for (int i = 0; i < size2; i++)
         {
             temp2[i] = numbers[i];
@@ -70,12 +72,14 @@ void read2(Numbers*& numbers, int& size2)
 
 void Show_file2(Numbers* numbers, int size2)
 {
-
+    int sum = 0;
     for (int i = 0; i < size2; i++)
     {
         cout << "\nNumber " << i + 1 << endl;
         numbers[i].show2();
+        sum += numbers[i].number;
     }
+    cout << "\nSum elements = " << sum << endl;
 }
 
 
@@ -98,6 +102,10 @@ int main()
         numbers[i].save2();
     }
 
+    delete[]numbers;
+
+    numbers = nullptr;
+    size2 = 0;
 
     read2(numbers, size2);
 
