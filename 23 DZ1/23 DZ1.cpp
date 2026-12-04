@@ -7,9 +7,9 @@
 using namespace std;
 
 const char* FILENAME = "D://Shopping_list.txt";
-const char* FILENAME2 = "D://numbers.txt";
 
-//Task 1
+
+
 struct Product
 {
     char name[50];
@@ -49,25 +49,14 @@ struct Product
 };
 
 
-void Show_file(Product* Shop, int size)
-{
-    for (int i = 0; i < size; i++)
-    {
-        cout << "\nProduct " << i + 1 << endl;
-        Shop[i].show();
-    }
-}
-
-
-
 void read(Product*& Shop, int& size)
 {
     ifstream file_in(FILENAME, ios_base::in);
     char buffer_name[50], buffer_price[50];
     while (!file_in.eof())
     {
-        file_in.getline(buffer_name, 50, '-');
-        file_in.getline(buffer_price, 50, '\n');
+        file_in.getline(buffer_name, 50,'-');
+        file_in.getline(buffer_price, 50,'\n');
 
         int price = atoi(buffer_price);
 
@@ -87,34 +76,21 @@ void read(Product*& Shop, int& size)
     }
 }
 
-//Task 2
-struct Numbers
+void Show_file(Product* Shop, int size)
 {
-    int number;
 
-    void enter()
+    for (int i = 0; i <size; i++)
     {
-        cout << "Enter number: ";
-        cin >> number;
+        cout << "\nProduct " << i + 1 << endl;
+        Shop[i].show();
     }
+}
 
-    void show()
-    {
-        cout << "\nNumber: " << number << endl;
-    }
-
-    void save()
-    {
-        ofstream output(FILENAME2, ios_base::app);
-        output << number;
-        output << "\n";
-        output.close();
-    }
 
 
 int main()
 {
-    cout << "Task 1\n";
+   cout << "Task 1\n";
     int size = 4;
     Product* Shop = new Product[size];
 
@@ -131,36 +107,15 @@ int main()
     {
         Shop[i].save();
     }
+
+    delete[]Shop;
+
+    Shop = nullptr;
+    size = 0;
+
     read(Shop, size);
     cout << "\nProducts from file:\n";
     Show_file(Shop, size);
 
     delete[]Shop;
-
-
-
-    cout << "\nTask 2\n";
-    int size2 = 3;
-    Numbers* number = new Numbers[size2];
-
-    for (int i = 0; i < size2; i++)
-    {
-        cout << "Enter number " << i + 1 << endl;
-        number[i].enter();
-    }
-
-    cout << "\nYour products:\n";
-    Show_file(Shop, size);
-
-    for (int i = 0; i < size; i++)
-    {
-        Shop[i].save();
-    }
-    read(Shop, size);
-    cout << "\nProducts from file:\n";
-    Show_file(Shop, size);
-
-    delete[]Shop;
-
-
 }
